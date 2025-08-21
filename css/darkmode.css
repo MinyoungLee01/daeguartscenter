@@ -1,0 +1,196 @@
+@charset "utf-8";
+
+body.darkmode {
+    background-color: black;
+}
+
+header.darkmode {
+    background-color: black;
+}
+
+header.shadow.darkmode {
+    box-shadow: 0 0 4px rgba(255, 255, 255, 0.3);
+}
+
+header.darkmode::after {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+header .logo.darkmode {
+    filter: invert(100%) grayscale(15%);
+}
+
+header nav a.darkmode {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+header nav>ul>li.darkmode {
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+header nav>ul>li.darkmode:hover {
+    background-color: white;
+}
+
+header nav>ul>li:hover>a.darkmode {
+    color: black;
+}
+
+header nav>ul>li>ul a.darkmode {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+header nav>ul>li>ul a.darkmode:hover {
+    color: white;
+}
+
+header .lang-btn.darkmode {
+    border-color: rgba(255, 255, 255, 0.5);
+    color: rgba(255, 255, 255, 0.9);
+}
+
+header .lang-btn.darkmode:hover {
+    background-color: white;
+    color: black;
+}
+
+header .search.darkmode {
+    background-color: black;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+header .search .content.darkmode {
+    background-color: black;
+    color: white;
+}
+
+header .search .search-btn.darkmode {
+    border-left: 1px solid rgba(255, 255, 255, 0.5);
+    background-color: black;
+}
+
+header .search .search-btn i.darkmode {
+    color: white;
+}
+
+header .search .search-btn.darkmode:hover {
+    background-color: white;
+}
+
+header .search .search-btn:hover i.darkmode {
+    color: black;
+}
+
+.performance h1.darkmode,
+.lecture h1.darkmode {
+    color: white;
+}
+
+.performance .swiper-button-next.darkmode,
+.lecture .swiper-button-next.darkmode {
+    /* background: linear-gradient(270deg, rgb(0, 0, 0), rgba(0, 0, 0, 0)); */
+}
+
+.performance .swiper-button-prev.darkmode,
+.lecture .swiper-button-prev.darkmode {
+    /* background: linear-gradient(90deg, rgb(0, 0, 0), rgba(0, 0, 0, 0)); */
+}
+
+.performance .swiper-button-next.darkmode:hover,
+.lecture .swiper-button-next.darkmode:hover,
+.performance .swiper-button-prev.darkmode:hover,
+.lecture .swiper-button-prev.darkmode:hover {
+    opacity: .4;
+}
+
+.swiper .textbox h2.darkmode {
+    border-color: rgba(255, 255, 255, 0.5);
+    color: white;
+}
+
+.swiper .textbox h3.darkmode {
+    color: white;
+    font-weight: 400;
+}
+
+main .grid .board h1.darkmode {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+main .grid .board h1.on.darkmode {
+    color: white;
+}
+
+main .grid .board>ul ul li *.darkmode {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+main .grid .board>ul ul li:hover a.darkmode {
+    color: white;
+}
+
+/* main .grid .box.darkmode {
+    color: black;
+} */
+
+main .gotop i.darkmode {
+    color: black;
+    text-shadow: 0px 0px 6px rgba(255, 255, 255, 0.6);
+}
+
+main .gotop i.darkmode:hover {
+    text-shadow: 0px 0px 6px white;
+}
+
+footer.darkmode {
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+footer .left img.darkmode {
+    filter: invert(100%);
+}
+
+footer .left .link a.darkmode {
+    color: white;
+}
+
+footer .left .number p.darkmode {
+    border-color: rgba(255, 255, 255, 0.5);
+    color: white;
+}
+
+footer .left .copy.darkmode {
+    color: white;
+}
+
+footer .right nav *.darkmode {
+    background-color: black;
+}
+
+footer .right nav>ul>li.darkmode {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+footer .right nav>ul>li span.darkmode {
+    color: white;
+}
+
+footer .right nav>ul>li span i.darkmode {
+    border-color: white;
+}
+
+footer .right nav>ul>li>ul.darkmode {
+    color: white;
+}
+
+footer .right nav>ul>li>ul>li.darkmode {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+footer .right nav>ul>li>ul>li:nth-child(5).darkmode {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+footer .right nav>ul>li>ul>li>ul>li a.darkmode {
+    color: white;
+}
